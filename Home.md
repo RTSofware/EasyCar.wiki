@@ -3,7 +3,7 @@ Bienvenido a la wiki de EasyCar!
 * [Página WEB](https://rtsofware.github.io/)
 * [Empresa](https://github.com/RTSofware/EasyCar/wiki/empresa)
 * [Documento Especificación de Requisitos](https://github.com/RTSofware/EasyCar/wiki/Requisitos)
-* [Planificación Proceso Unificado de Desarrollo](https://github.com/RTSofware/EasyCar/wiki/planificación)
+* [Planificación Proceso Unificado de Desarrollo](https://github.com/RTSofware/EasyCar/wiki/planificacion)
 * [Diagramas de Análisis y Diseño](https://github.com/RTSofware/EasyCar/wiki/diagramas)
 * [Mapa de procesos](https://github.com/RTSofware/EasyCar/wiki/mapa)
 * [Evaluación de madurez de la empresa](https://github.com/RTSofware/EasyCar/wiki/madurez)
