@@ -4,4 +4,5 @@ Bienvenido a la wiki de EasyCar!
 * [Empresa](https://github.com/RTSofware/EasyCar/wiki/empresa)
 * [Mapa de procesos](https://github.com/RTSofware/EasyCar/wiki/mapa)
 * [Evaluación de madurez de la empresa](https://github.com/RTSofware/EasyCar/wiki/madurez)
+* [Gestión de la Configuración](https://github.com/RTSofware/EasyCar/wiki/CM)
 * [Actas](https://github.com/RTSofware/EasyCar/wiki/actas)
