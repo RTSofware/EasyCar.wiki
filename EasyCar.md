@@ -7,16 +7,16 @@
 
 ## Planificación según PUD
 
-[Planificacion](https://github.com/RTSofware/EasyHotel/blob/master/planification/easyHotel%20-%20PUD.pdf)
+[Planificacion](https://github.com/RTSofware/EasyCar/wiki/planificacion)
 
 ## Simulación según PUD
 
-[Simulación ](https://github.com/RTSofware/EasyHotel/blob/master/planification/easyHotel%20-%20PUD.pdf)
+[Simulación ](https://github.com/RTSofware/EasyCar/wiki/simulacion)
 
 ## Gestión de la Configuración
 
-[Gestión de la Configuración](https://github.com/RTSofware/EasyHotel/blob/master/planification/easyHotel%20-%20PUD.pdf)
+[Gestión de la Configuración](https://github.com/RTSofware/EasyCar/wiki/Gestión-de-la-Configuración)
 
 ## Gestión de Calidad
 
-[Gestión de Calidad](https://github.com/RTSofware/EasyHotel/blob/master/planification/easyHotel%20-%20PUD.pdf)
+[Gestión de Calidad](https://github.com/RTSofware/EasyCar/wiki/Gestión-de-Calidad)
