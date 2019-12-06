@@ -1,2 +1,2 @@
 Aquí tenemos la planificación del proyecto realizada en la iteración 0 del PUD, la cual sera utilizada para llevar a cabo el proyecto EasyCar: 
-[Planificación](https://github.com/RTSofware/EasyCar/blob/master/planification/easyCar%20-%20PUD.pdf)
+* [Planificación](https://github.com/RTSofware/EasyCar/blob/master/planification/easyCar%20-%20PUD.pdf)
