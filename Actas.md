@@ -1,4 +1,10 @@
 A continuación se muestran los enlaces a todas las actas realizadas durante las reuniones del equipo para la realización de este proyecto
-* [Acta 26 diciembre](#)
-* [Acta 27 diciembre](#)
-* [Acta 28 diciembre](#)
+* [Acta 28 septiembre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta01.pdf)
+* [Acta 7 octubre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta02.pdf)
+* [Acta 16 octubre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta03.pdf)
+* [Acta 11 noviembre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta04.pdf)
+* [Acta 14 noviembre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta05.pdf)
+* [Acta 18 noviembre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta06.pdf)
+* [Acta 21 noviembre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta07.pdf)
+* [Acta 27 noviembre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta08.pdf)
+* [Acta 5 diciembre](https://github.com/RTSofware/rtsofware.github.io/blob/master/acts/acta09.pdf)
