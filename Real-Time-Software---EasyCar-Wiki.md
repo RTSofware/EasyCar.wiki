@@ -10,7 +10,7 @@
 * [Actas](https://github.com/RTSofware/EasyCar/wiki/actas)
 * [Planificación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/planificacion)
 * [Simulación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/simulacion)
-* [Gestión de la Configuración](https://github.com/RTSofware/EasyCar/wiki/CM)
+* [Gestión de la Configuración](https://github.com/RTSofware/EasyCar/wiki/Gestión-de-la-Configuración)
 * [Gestión de Calidad](https://github.com/RTSofware/EasyCar/wiki/Calidad)
 
 
