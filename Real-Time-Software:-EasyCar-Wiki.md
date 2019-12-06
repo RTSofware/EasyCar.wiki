@@ -6,6 +6,9 @@
 * [Mapa de procesos RTSoftware](https://github.com/RTSofware/EasyCar/wiki/mapa)
 * [Evaluación de madurez de la empresa](https://github.com/RTSofware/EasyCar/wiki/madurez)
 
+## Proyecto EasyHotel
+* [Planificación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/easyhotel)
+
 ## Proyecto EasyCar
 * [Actas](https://github.com/RTSofware/EasyCar/wiki/actas)
 * [Planificación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/planificacion)
