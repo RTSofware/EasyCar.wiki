@@ -1,4 +1,4 @@
-A continuación se pueden ver los archivos correspondientes a los procesos según el nivel de madurez de iso 33000 
+A continuación se pueden ver los archivos correspondientes a los procesos según el nivel de madurez de iso 33000 que hemos definido e implementado en nuestra empresa:
 
 ## Nivel 1
 * [Proceso de Implementación](https://github.com/RTSofware/rtsofware.github.io/blob/master/processes/Proceso%20de%20Implementaci%C3%B3n.pdf)
