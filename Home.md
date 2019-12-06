@@ -13,7 +13,7 @@
 * [Planificación de EasyHotel según el PUD](https://github.com/RTSofware/EasyHotel/blob/master/planification/easyHotel%20-%20PUD.pdf)
 
 ## Proyecto EasyCar
-* [Wiki](#)
+* [Wiki](https://github.com/RTSofware/EasyCar/wiki/EasyCar)
 * [Repositorio](https://github.com/RTSofware/EasyCar)
 * [Planificación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/planificacion)
 * [Simulación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/simulacion)
