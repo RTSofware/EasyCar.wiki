@@ -1,16 +1,18 @@
 # Wiki de Real Time Software
 
 ## Empresa
+* [Actas](https://github.com/RTSofware/EasyCar/wiki/actas)
 * [Empresa](https://github.com/RTSofware/EasyCar/wiki/empresa)
 * [Página Web](https://rtsofware.github.io/)
 * [Mapa de procesos RTSoftware](https://github.com/RTSofware/EasyCar/wiki/mapa)
 * [Evaluación de madurez de la empresa](https://github.com/RTSofware/EasyCar/wiki/madurez)
 
 ## Proyecto EasyHotel
+* [Repositorio] (https://github.com/RTSofware/EasyHotel)
 * [Planificación de EasyHotel según el PUD](https://github.com/RTSofware/EasyCar/wiki/easyhotel)
 
 ## Proyecto EasyCar
-* [Actas](https://github.com/RTSofware/EasyCar/wiki/actas)
+* [Repositorio] (https://github.com/RTSofware/EasyCar)
 * [Planificación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/planificacion)
 * [Simulación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/simulacion)
 * [Gestión de la Configuración](https://github.com/RTSofware/EasyCar/wiki/Gestión-de-la-Configuración)
