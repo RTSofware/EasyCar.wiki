@@ -8,11 +8,11 @@
 * [Evaluación de madurez de la empresa](https://github.com/RTSofware/EasyCar/wiki/madurez)
 
 ## Proyecto EasyHotel
-* [Repositorio] (https://github.com/RTSofware/EasyHotel)
+* [Repositorio](https://github.com/RTSofware/EasyHotel)
 * [Planificación de EasyHotel según el PUD](https://github.com/RTSofware/EasyCar/wiki/easyhotel)
 
 ## Proyecto EasyCar
-* [Repositorio] (https://github.com/RTSofware/EasyCar)
+* [Repositorio](https://github.com/RTSofware/EasyCar)
 * [Planificación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/planificacion)
 * [Simulación de EasyCar según el PUD](https://github.com/RTSofware/EasyCar/wiki/simulacion)
 * [Gestión de la Configuración](https://github.com/RTSofware/EasyCar/wiki/Gestión-de-la-Configuración)
