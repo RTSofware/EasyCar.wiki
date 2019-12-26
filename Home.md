@@ -21,5 +21,5 @@
 * [Gestión de Calidad](https://github.com/RTSofware/EasyCar/wiki/Gestión-de-Calidad)
 
 ## Proyecto Sistema Bancario
-* [Informe de pruebas]
-* [Informe del plan de mantenimiento]
+* [Informe de pruebas]()
+* [Informe del plan de mantenimiento](https://github.com/RTSofware/EasyCar/wiki/Plan-de-mantenimiento)
